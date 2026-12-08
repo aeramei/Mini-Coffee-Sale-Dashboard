@@ -1,4 +1,4 @@
-# Excel-Data-Analysis-Dashboard-1
+# Mini Coffee Sale Analysis
 Mini Coffee Sales Dashboard in Excel showcasing sales trends and key insights
 
 ## Dashboard
