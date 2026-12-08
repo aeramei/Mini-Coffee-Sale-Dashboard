@@ -9,8 +9,8 @@ This project is an interactive Coffee Sales Dashboard designed to analyze sales 
 🎥 YouTube - “Coffee Sales Dashboard Tutorial” → https://youtu.be/m13o5aqeCbM?si=An2cB7OASU_CuRiL
 
 ## Datasets used
-- <a href="https://github.com/khinezinthant-DA/Excel-Data-Analysis-Dashboard-1/blob/main/coffeeOrdersData_rawdata.xlsx">Raw Dataset</a>
-- <a href="https://github.com/khinezinthant-DA/Excel-Data-Analysis-Dashboard-1/blob/main/coffeeOrdersData_processeddata.xlsx">Processed Dataset and Interactive Dashboard</a>
+- <a href="https://github.com/aeramei/Mini-Coffee-Sale-Dashboard/blob/master/coffeeOrdersData_rawdata.xlsx">Raw Dataset</a>
+- <a href="https://github.com/aeramei/Mini-Coffee-Sale-Dashboard/blob/master/coffeeOrdersData_processeddata.xlsx">Processed Dataset and Interactive Dashboard</a>
 
 ## Features Overview
 #### Total Sales Over Time
